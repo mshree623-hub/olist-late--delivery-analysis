@@ -1,3 +1,4 @@
+![Dashboard](dashboard1.png)
 ![Chart](chart.png)
 
 # Do Late Deliveries Lower Customer Ratings?
@@ -8,10 +9,11 @@ Late orders average 2.27 stars. On-time orders average 4.29 stars.
 ## Business Question
 Why are customers unhappy, and what should the company fix?
 
-## Data
+## Data 
 Olist Brazilian E-Commerce dataset (Kaggle): orders and reviews.
 
 ## Tools
+Excel (cleaning, XLOOKUP, chart), Oracle SQL, Power BI
 Excel (cleaning, XLOOKUP, chart), Oracle SQL
 
 ## Process
