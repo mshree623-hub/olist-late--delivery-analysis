@@ -13,8 +13,7 @@ Why are customers unhappy, and what should the company fix?
 Olist Brazilian E-Commerce dataset (Kaggle): orders and reviews.
 
 ## Tools
-Excel (cleaning, XLOOKUP, chart), Oracle SQL, Power BI
-Excel (cleaning, XLOOKUP, chart), Oracle SQL
+Excel (cleaning, XLOOKUP, chart), Oracle SQL,python(pandas),powerbi
 
 ## Process
 1. Checked 99,441 orders for duplicates (none found)
@@ -22,6 +21,7 @@ Excel (cleaning, XLOOKUP, chart), Oracle SQL
 3. Calculated delay = delivery date minus promised date
 4. Joined orders with reviews and compared late vs on-time orders
 5. Matched results in Excel and SQL (6,534 late orders)
+6. Repeated the analysis in Python (pandas) and confirmed the same result
 
 ## Recommendation
 Improve delivery performance, since late orders get much lower ratings.
