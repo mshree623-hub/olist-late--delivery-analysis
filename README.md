@@ -23,6 +23,9 @@ Excel (cleaning, XLOOKUP, chart), Oracle SQL,python(pandas),powerbi
 4. Joined orders with reviews and compared late vs on-time orders
 5. Matched results in Excel and SQL (6,534 late orders)
 6. Repeated the analysis in Python (pandas) and confirmed the same result
+7.   7. Late orders average 2.27 stars vs 4.29 for on-time orders.
+8.São Paulo (SP) generates the most sales (about 5.07M).
+ 9.Lowest-rated category: security_and_services (2.50).
 
 ## Recommendation
 Improve delivery performance, since late orders get much lower ratings.
