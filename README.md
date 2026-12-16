@@ -1,4 +1,5 @@
-![Dashboard](dashboard1.png)
+![Dashboard top](dashboard_top.png)
+![Dashboard bottom](dashboard_bottom.png)
 ![Chart](chart.png)
 
 # Do Late Deliveries Lower Customer Ratings?
